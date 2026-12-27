@@ -28,6 +28,6 @@
 <p align="center">
   <a href="./projetos/what-we-desire.md"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/what-we-desire-banner-dark.png">
-    <img src="assets/what-we-desire-banner.png" width="100%" alt="What We Desire — roguelike para PC feito em Godot. Em breve na Steam. O Maioral na floresta e na tela de seleção de herói.">
+    <img src="assets/what-we-desire-banner.png" width="100%" alt="What We Desire — jogo para PC feito em Godot. Guie seu herói por uma floresta de cartas. A cada turno, escolha quais monstros enfrentar e quais tesouros deixar para trás. Em breve na Steam.">
   </picture></a>
 </p>
