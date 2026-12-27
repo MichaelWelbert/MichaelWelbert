@@ -1,21 +1,13 @@
-<div align="center">
-  <h1>Projetos em destaque</h1>
-  <p>Desenvolvimento mobile &amp; jogos</p>
-  <p>
-    <a href="https://www.linkedin.com/in/michael-welbert-b766372ba/"><img src="assets/linkedin.webp" width="100" height="25" alt="LinkedIn"></a>
-    &nbsp;
-    <a href="mailto:michael.welbert@sga.pucminas.br"><img src="assets/gmail.webp" width="77" height="25" alt="Gmail"></a>
-    &nbsp;
-    <a href="https://instagram.com/_.michaels._"><img src="assets/instagram.webp" width="111" height="25" alt="Instagram"></a>
-  </p>
-</div>
-
-<hr>
+<p align="center">
+  <a href="https://www.linkedin.com/in/michael-welbert-b766372ba/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:michael.welbert@sga.pucminas.br"><img src="assets/gmail.svg" alt="Gmail"></a>
+  <a href="https://instagram.com/_.michaels._"><img src="assets/instagram.svg" alt="Instagram"></a>
+</p>
 
 <p align="center">
-  <a href="./projetos/vaivolta.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/vaivolta-banner-dark.png">
-    <img src="assets/vaivolta-banner.png" width="100%" alt="VaiVolta — Aplicativo Android para controle de entregas e devoluções de produtos retornáveis, estoque e saldos por cliente, mesmo offline. Kotlin e Jetpack Compose. Em breve na Play Store.">
+  <a href="./projetos/receita-na-medida.md"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/receita-banner-dark.png">
+    <img src="assets/receita-banner.png" width="100%" alt="Receita na Medida — conversão de medidas e adaptação de receitas com IA via Firebase e Gemini. Android, Kotlin e Jetpack Compose. Em desenvolvimento.">
   </picture></a>
 </p>
 
@@ -26,10 +18,16 @@
   </picture></a>
 </p>
 
-<h2>Jogo</h2>
-<div align="center">
-  <a href="./projetos/what-we-desire.md"><img src="assets/what-we-desire.png" width="100%" alt="Cenário de fantasia de What We Desire"></a>
-</div>
-<h3>What We Desire</h3>
-<p>Jogo de cartas de fantasia sombria, no qual escolhas e encontros conduzem a jornada do personagem.</p>
-<p><code>Game design</code> · <code>Jogo de cartas</code> · <em>Em desenvolvimento</em></p>
+<p align="center">
+  <a href="./projetos/vaivolta.md"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/vaivolta-banner-dark.png">
+    <img src="assets/vaivolta-banner.png" width="100%" alt="VaiVolta — Aplicativo Android para controle de entregas e devoluções de produtos retornáveis, estoque e saldos por cliente, mesmo offline. Kotlin e Jetpack Compose. Em breve na Play Store.">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="./projetos/what-we-desire.md"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/what-we-desire-banner-dark.png">
+    <img src="assets/what-we-desire-banner.png" width="100%" alt="What We Desire — roguelike para PC feito em Godot. Em breve na Steam. O Maioral na floresta e na tela de seleção de herói.">
+  </picture></a>
+</p>
