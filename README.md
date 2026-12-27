@@ -1,28 +1,57 @@
-## Oiii eu sou o Michael Welbert, desenvolvedor mobile android!
 <div align="center">
-  <a href="https://github.com/michaelwelbert">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=michaelwelbert&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michaelwelbert&count_private=true&langs_count=2&theme=dracula&hide=html,swift,dart"/>
-</div>
-<div style="display: inline_block"><br>
-    <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg">
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-plain.svg">
-  <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg">
-   <img align="right" alt="Rafa-pic"  style="border-radius:50px;" src="https://user-images.githubusercontent.com/68998044/175818206-7c1af18c-d099-4eb3-b869-817ce3fbc75f.png" width="190" height="140" />
-
-  ##
- 
-<div> 
-  <a href="https://instagram.com/_.michaels._" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:michael.welbert@sga.pucminas.br"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/michaelwelbert" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/michaelwelbert/michaelwelbert/blob/output/github-contribution-grid-snake.svg)
- 
+  <img src="./portfolio-hero.png" width="100%" alt="Michael Welbert — Desenvolvedor Mobile" />
 </div>
 
+## Projetos em destaque
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="#vaivolta"><img src="./portfolio-vaivolta.png" width="100%" alt="Telas do VaiVolta" /></a>
+      <h3><a href="#vaivolta">VaiVolta</a></h3>
+      Gestão offline de produtos retornáveis para pequenos negócios.
+    </td>
+    <td width="50%" valign="top">
+      <a href="#gravando"><img src="./portfolio-gravando.png" width="100%" alt="Telas do Gravando" /></a>
+      <h3><a href="#gravando">Gravando</a></h3>
+      Gravação de vídeos por roteiro com comandos de voz.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="#what-we-desire"><img src="./portfolio-what-we-desire.jpg" width="100%" alt="Ilustração conceitual de What We Desire" /></a>
+      <h3><a href="#what-we-desire">What We Desire</a></h3>
+      Jogo independente em desenvolvimento.
+    </td>
+  </tr>
+</table>
 
+*VaiVolta e Gravando: capturas do emulador em molduras de apresentação. What We Desire: ilustração conceitual.*
 
+## VaiVolta
+
+Aplicativo Android para registrar entregas e devoluções de produtos retornáveis, acompanhar saldos por cliente e gerir estoque offline.
+
+**Tecnologias** · Kotlin, Jetpack Compose, Room e Hilt
+
+[Política de privacidade](https://github.com/MichaelWelbert/vaivolta-privacy)
+
+## Gravando
+
+[Ver editor de roteiro](./portfolio-gravando-editor.png)
+
+Aplicativo Android para gravar vídeos a partir de roteiros, com comandos de voz, detecção de silêncio e montagem dos takes.
+
+**Tecnologias** · Kotlin, Jetpack Compose, Vosk e Media3
+
+[Política de privacidade](https://github.com/MichaelWelbert/gravando-privacy)
+
+## What We Desire
+
+Jogo independente em desenvolvimento.
+
+---
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/michael-welbert-b766372ba/) · [E-mail](mailto:michael.welbert@sga.pucminas.br) · [Instagram](https://instagram.com/_.michaels._)
