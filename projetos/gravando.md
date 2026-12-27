@@ -1,4 +1,7 @@
-![Gravando — Grave no seu ritmo, cena por cena. O personagem do app acompanha o roteiro no celular apoiado em um tripé.](./imagens/gravando-capa.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./imagens/gravando-capa-dark.png">
+  <img src="./imagens/gravando-capa.png" width="100%" alt="Gravando — Grave no seu ritmo, cena por cena. O personagem do app acompanha o roteiro no celular apoiado em um tripé.">
+</picture>
 
 ## O desafio de gravar sozinho
 
@@ -44,34 +47,7 @@ O teleprompter compara as palavras já confirmadas com o roteiro para localizar 
 
 ### Arquitetura e Clean Code
 
-O Gravando usa um único módulo Android. A **camada de apresentação** fica em **feature**, com telas e ViewModels agrupados por funcionalidade. Em **core**, o domínio define as regras da sessão, os repositórios cuidam dos dados e os componentes de mídia controlam a captura e a montagem.
-
-O editor de roteiros ilustra a separação de responsabilidades. A tela mostra o texto e indica se as alterações foram salvas. O ViewModel coordena as edições e recebe pelo construtor um repositório definido por uma interface. A implementação que usa o Room concentra o acesso ao banco de dados.
-
-**Estrutura resumida dos pacotes**
-
-```text
-gravando/
-├── feature/
-│   ├── preparation/    Editor de roteiro
-│   ├── scripts/        Lista de roteiros
-│   ├── recording/      Tela de gravação
-│   └── sessions/       Revisão dos takes
-├── navigation/         Rotas entre telas
-└── core/
-    ├── domain/         Regras da sessão
-    │   ├── repository/ Contratos de dados
-    │   └── usecase/    Casos de uso
-    ├── data/           Repositórios
-    │   └── local/      Banco Room e DAOs
-    ├── capture/        Captura de áudio e vídeo
-    ├── voice/          Reconhecimento de voz
-    ├── prompt/         Leitura do roteiro
-    ├── generation/     Coordenação da montagem
-    └── export/         Geração do arquivo final
-```
-
-A **injeção de dependências é manual**. O **AppContainer** cria e conecta os componentes do aplicativo. Em um teste do editor, um repositório em memória simula um salvamento lento. Se o autor continuar escrevendo, a confirmação da versão anterior precisa deixar claro que ainda há alterações pendentes.
+A arquitetura do Gravando segue os princípios de **Clean Code**. A interface apresenta o estado da gravação, as regras da sessão determinam quando avançar ou repetir uma cena e os repositórios cuidam da persistência dos dados. A injeção manual de dependências permite testar essas decisões sem acionar a câmera ou o microfone.
 
 ### Tecnologias e decisões de implementação
 
