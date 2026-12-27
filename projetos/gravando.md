@@ -1,32 +1,54 @@
-![Gravando — Errou uma fala? Repita só aquela cena. Telas de início por voz e de take finalizado.](./imagens/gravando-capa.png)
+![Gravando — Grave no seu ritmo, cena por cena. O personagem do app acompanha o roteiro no celular apoiado em um tripé.](./imagens/gravando-capa.png)
 
-**Gravando** é um aplicativo Android para quem grava vídeos sozinho. Você escreve um roteiro, acompanha as falas na tela da câmera e usa a voz para começar a gravar ou repetir uma cena.
+Criei o **Gravando** para quem apresenta o vídeo e também cuida da câmera. Com o celular no tripé, você pode iniciar a gravação por voz, ler o roteiro na tela e repetir uma cena sem sair do lugar.
 
-## Do roteiro ao vídeo final
+## Como funciona
 
-**Por que os últimos 10 minutos mudam tudo no futebol?** Esse é o tema do vídeo que aparece nas capturas da Play Store. O roteiro tem cinco cenas. A abertura precisou de quatro tentativas, e as outras quatro cenas ficaram prontas de primeira.
+Imagine que você terminou de gravar um tutorial e percebeu que pulou um detalhe no segundo passo. Se você dividiu o roteiro em cenas, basta gravar esse passo de novo. A abertura e o restante do tutorial já estão prontos.
 
-![Roteiro dividido em cinco cenas e gravação da primeira fala sobre os minutos finais de uma partida, com teleprompter e indicador de voz.](./imagens/gravando-roteiro.png)
+![Do roteiro à câmera. O editor organiza as falas em cenas e o teleprompter exibe a fala da vez sobre a imagem da câmera.](./imagens/gravando-roteiro.png)
 
-**Divida o texto em cenas.** Na abertura, o apresentador pergunta por que os minutos finais de uma partida parecem valer mais que os anteriores. Na cena seguinte, ele explica como o time que está ganhando recua para proteger o resultado. Cada trecho pode ser gravado separadamente.
+**Prepare as falas e diga “Começar”.** Depois de dividir o roteiro no editor, toque em **Gravar**. Quando estiver em posição, dê o comando de voz. O teleprompter mostra a fala da vez sobre a imagem da câmera e pode rolar em velocidade fixa ou acompanhar a sua leitura.
 
-**Grave sem voltar até o celular.** Toque em **Gravar** e diga **“Começar”** quando estiver pronto. O teleprompter mostra a fala da cena junto à câmera. Na configuração da imagem, dois segundos de silêncio encerram o take. Se você voltar a falar antes disso, a gravação continua.
+**Aprove ou repita.** Você escolhe quanto tempo de silêncio marca o fim de cada gravação, também chamada de take. Na revisão por voz, diga **“Sim”** para seguir ou **“Não”** para repetir. O app guarda as tentativas para você comparar depois.
 
-![Quatro versões da primeira cena e resumo com o Take 4 aprovado na abertura, cinco takes aprovados e três descartados.](./imagens/gravando-montagem.png)
+![Das cenas ao vídeo. A tela de revisão permite comparar as versões de uma cena e o resumo mostra os takes aprovados na ordem do roteiro.](./imagens/gravando-montagem.png)
 
-**Escolha a melhor abertura.** Ao terminar uma fala, diga **“Não”** para refazer a cena. Na tela **Takes desta cena**, você pode assistir às tentativas, selecionar a que preferir e tocar em **Usar**. No exemplo, o **Take 4** foi escolhido para abrir o vídeo.
-
-**Monte o vídeo.** Confira a lista de **Takes aprovados** e toque em **Gerar vídeo final**. O Gravando reúne os cinco trechos na ordem do roteiro. Você também pode baixar um take individual para editar ou compartilhar.
+**Escolha as melhores falas.** Você pode voltar à primeira tentativa de uma cena mesmo depois de aprovar outra. Confira a seleção, ajuste a pausa entre as cenas e toque em **Gerar vídeo final**. O app reúne as gravações na ordem do roteiro e preserva os originais no celular.
 
 ## Por dentro do Gravando
 
-Desenvolvi o aplicativo em **Kotlin** com **Jetpack Compose** e usei a API **Camera2** do Android para controlar a câmera.
+Desenvolvi o app para **Android** em **Kotlin**, com **Jetpack Compose** na interface. Usei a **Camera2** para controlar a câmera e o **Room** para guardar os roteiros, as sessões e a escolha de cada tomada. O reconhecimento de voz funciona no próprio celular, mesmo sem internet.
 
-**Como o app distingue uma fala de um comando?** O Vosk reconhece comandos no próprio aparelho, sem internet. Durante a gravação, o app suspende os comandos e usa o detector de voz do WebRTC para acompanhar as pausas. Assim, você pode dizer “sim” ou “não” no meio de uma fala sem encerrar a cena.
+### Quando “não” faz parte do roteiro
 
-**O que acontece se o roteiro mudar?** Cada sessão guarda uma cópia do roteiro no banco de dados local, com o Room. Você pode atualizar a análise para outra partida e ainda consultar as falas da gravação anterior.
+Um dos desafios foi distinguir o comando para refazer uma cena da primeira palavra da cena seguinte. Imagine que a próxima fala seja **“Não precisa decorar o roteiro inteiro”**. Se o app reagisse assim que ouvisse “não”, voltaria à cena anterior bem na hora em que você começou a nova.
 
-**Como o app monta o vídeo?** Para cada cena, ele identifica o take escolhido e calcula o trecho a aproveitar a partir do início da fala e da pausa final. A montagem roda em segundo plano. Se você começar outra gravação, a câmera ganha prioridade.
+No modo de avanço automático, o Gravando consulta o início da próxima fala. Se ela começa com “não”, o app espera **um segundo de silêncio** antes de aceitar a palavra isolada como comando. Se você continuar a frase nesse intervalo, a gravação segue.
+
+O **Vosk** reconhece as palavras e o **WebRTC VAD** detecta a presença de voz. O app combina esses sinais com o roteiro para decidir quando refazer a cena.
+
+### Como o teleprompter acompanha a leitura
+
+O reconhecimento de voz pode corrigir uma palavra enquanto você ainda está falando. Se a tela seguisse cada correção, o texto poderia pular de uma linha para outra. Por isso, o Gravando usa as palavras já confirmadas para localizar sua posição no roteiro. Entre essas referências, estima o avanço pelo seu ritmo de fala. Se você faz uma pausa, o texto espera por você.
+
+### Organização do projeto
+
+Organizei as telas por funcionalidade em **feature**. Em **core**, separei a captura de áudio e vídeo das regras que interpretam a fala. Assim, consigo testar a interpretação de comandos e o avanço do texto com a câmera desligada.
+
+```text
+gravando/
+├── feature/
+│   ├── scripts/       Editor de roteiros
+│   ├── recording/     Tela de gravação
+│   └── sessions/      Revisão das tomadas
+└── core/
+    ├── domain/        Regras de gravação e leitura
+    ├── capture/       Captura de áudio e vídeo
+    ├── voice/         Reconhecimento de voz
+    ├── prompt/        Sincronização da fala com o texto
+    └── export/        Montagem do vídeo final
+```
 
 ---
 
