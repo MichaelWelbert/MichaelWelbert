@@ -12,6 +12,7 @@ Aplicativo Android para gravar vídeos a partir de um roteiro. Organiza as cenas
   <tr><td>Início e roteiros recentes</td><td>Edição de roteiro</td></tr>
 </table>
 
-**Tecnologias** · Kotlin, Jetpack Compose, Vosk e Media3
 
 [Política de privacidade](https://github.com/MichaelWelbert/gravando-privacy) · [Voltar ao perfil](../README.md)
+
+**Disponibilidade prevista** · Em breve na Play Store.

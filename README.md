@@ -1,45 +1,14 @@
-## Projetos em destaque
+<h1>Projetos em destaque</h1>
 
-<a href="./projetos/vaivolta.md"><img align="left" width="38%" src="./portfolio-vaivolta.png" alt="Tela inicial do VaiVolta em composição café e marsala" /></a>
+<p>
+  <strong>Contato</strong>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/michael-welbert-b766372ba/"><img src="./assets/icones/linkedin-badge.svg" alt="LinkedIn" /></a>
+  <a href="mailto:michael.welbert@sga.pucminas.br"><img src="./assets/icones/gmail-badge.svg" alt="E-mail" /></a>
+  <a href="https://instagram.com/_.michaels._"><img src="./assets/icones/instagram-badge.svg" alt="Instagram" /></a>
+</p>
 
-### [VaiVolta](./projetos/vaivolta.md)
+<p><a href="./projetos/vaivolta.md"><img width="100%" src="./assets/vaivolta-banner.png" alt="VaiVolta — controle de entregas e devoluções de produtos retornáveis, com estoque e saldos por cliente mesmo offline. Kotlin e Jetpack Compose. Em breve na Play Store." /></a></p>
 
-Controle de entregas e devoluções de produtos retornáveis. Acompanhe o estoque e os saldos por cliente mesmo offline.
+<p><a href="./projetos/gravando.md"><img width="100%" src="./assets/gravando-banner.png" alt="Gravando — aplicativo Android para gravar vídeos a partir de roteiros, com comandos de voz e montagem de takes. Kotlin e Jetpack Compose. Em breve na Play Store." /></a></p>
 
-**Kotlin · Jetpack Compose · Room · Hilt**
-
-[Explorar o projeto →](./projetos/vaivolta.md)
-
-<br clear="all" />
-
-<a href="./projetos/gravando.md"><img align="left" width="38%" src="./portfolio-gravando.png" alt="Tela inicial do Gravando em composição café e marsala" /></a>
-
-### [Gravando](./projetos/gravando.md)
-
-Gravação de vídeos a partir de roteiros, com comandos de voz, detecção de silêncio e montagem de takes.
-
-**Kotlin · Jetpack Compose · Vosk · Media3**
-
-[Explorar o projeto →](./projetos/gravando.md)
-
-<br clear="all" />
-
-<a href="#what-we-desire"><img align="left" width="38%" src="./portfolio-game-conceito.png" alt="Arte conceitual de What We Desire" /></a>
-
-### What We Desire
-
-Jogo independente em desenvolvimento.
-
-[Sobre o projeto ↓](#what-we-desire)
-
-<br clear="all" />
-
-*As telas dos aplicativos são capturas reais. A arte de What We Desire é conceitual.*
-
-## What We Desire
-
-Jogo independente em desenvolvimento.
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/michael-welbert-b766372ba/) · [E-mail](mailto:michael.welbert@sga.pucminas.br) · [Instagram](https://instagram.com/_.michaels._)
+<p><a href="./projetos/what-we-desire.md"><img width="100%" src="./assets/what-we-desire-banner.png" alt="What We Desire — jogo independente em desenvolvimento. Arte conceitual." /></a></p>

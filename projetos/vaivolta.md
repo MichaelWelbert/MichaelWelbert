@@ -1,6 +1,6 @@
 # VaiVolta
 
-Aplicativo Android para pequenos negócios que trabalham com produtos retornáveis, como galões de água. Permite acompanhar o estoque disponível e a quantidade em posse de cada cliente, registrando entregas e devoluções mesmo sem conexão.
+Aplicativo Android para gestão de retornáveis, como embalagens de bebidas e pallets. Permite registrar entregas e devoluções, acompanhar saldos por cliente e consultar o histórico mesmo sem conexão.
 
 ## Telas
 
@@ -22,6 +22,7 @@ O registro de movimentações atualiza os saldos. O histórico permite consultar
   </tr>
 </table>
 
-**Tecnologias** · Kotlin, Jetpack Compose, Room e Hilt
 
 [Política de privacidade](https://github.com/MichaelWelbert/vaivolta-privacy) · [Voltar ao perfil](../README.md)
+
+**Disponibilidade prevista** · Em breve na Play Store.
