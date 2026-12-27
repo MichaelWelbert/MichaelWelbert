@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./imagens/gravando-capa-dark.png">
-  <img src="./imagens/gravando-capa.png" width="100%" alt="Gravando — Grave no seu ritmo, cena por cena. O personagem do app acompanha o roteiro no celular apoiado em um tripé.">
-</picture>
+![Gravando — Grave no seu ritmo, cena por cena. O personagem do app acompanha o roteiro no celular apoiado em um tripé.](./imagens/gravando-capa.png#gh-light-mode-only)![Gravando — Grave no seu ritmo, cena por cena. O personagem do app acompanha o roteiro no celular apoiado em um tripé.](./imagens/gravando-capa-dark.png#gh-dark-mode-only)
 
 ## O desafio de gravar sozinho
 
@@ -66,5 +63,7 @@ A arquitetura do Gravando segue os princípios de **Clean Code**. A interface ap
 ## Disponibilidade
 
 O Gravando está em **fase de testes fechados na Google Play**. O lançamento para o público geral está previsto para breve, com distribuição pela **Play Store em todos os países**.
+
+O **código-fonte** fica em um **repositório privado** porque o Gravando é um projeto comercial com monetização prevista pela Google Play.
 
 [Política de privacidade](https://github.com/MichaelWelbert/gravando-privacy) · [Voltar ao perfil](../README.md)
