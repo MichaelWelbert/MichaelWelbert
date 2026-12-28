@@ -64,7 +64,7 @@ O **Hilt** injeta os repositórios pelo construtor dos ViewModels. Nos testes, e
 
 ## Disponibilidade
 
-O lançamento do VaiVolta está previsto para breve na **Play Store**. O plano gratuito permite cadastrar até **30 clientes ativos**. A assinatura **Premium** oferece clientes ilimitados e relatórios em PDF e CSV.
+O VaiVolta está em **teste fechado na Google Play**. O plano gratuito permite cadastrar até **30 clientes ativos**. A assinatura **Premium** oferece clientes ilimitados e relatórios em PDF e CSV.
 
 O código-fonte fica em **repositório privado** por se tratar de um produto comercial com monetização por assinatura via Google Play.
 
